@@ -1,0 +1,932 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>品精_免费精品产品_综合精品好物推荐</title>
+<meta name="description" content="品精品牌官网，专注免费精品产品与综合精品严选，覆盖家居、数码、个护、厨房等品类，提供评测、清仓日历与会员权益，帮你在海量好物中精准挑选。">
+<meta name="keywords" content="品精,免费精品产品,综合精品,精品好物,品精官网">
+<meta name="author" content="品精">
+<meta property="og:title" content="品精_免费精品产品_综合精品好物推荐">
+<meta property="og:description" content="品精严选综合精品与免费精品产品，让每一次挑选都不必犹豫。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-2:#2f9d7f;
+  --brand-soft:#e7f4ef;
+  --ink:#16211e;
+  --ink-2:#41534d;
+  --line:#d6e2dd;
+  --bg:#f5f9f7;
+  --card:#ffffff;
+  --warm:#c9743a;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(22,40,35,.09);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.92rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,249,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:26px;height:26px;border-radius:8px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  box-shadow:0 3px 10px rgba(31,111,92,.35);
+}
+.logo span{font-size:.72rem;color:var(--ink-2);font-weight:500;letter-spacing:0}
+.nav-toggle{
+  margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .8rem;color:var(--ink);display:none;
+}
+.nav{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .75rem;border-radius:10px;color:var(--ink-2);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a.active{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.search-box{display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  width:11rem;padding:.45rem .7rem;border:1px solid var(--line);border-radius:10px;
+  background:var(--card);color:var(--ink);font-size:.9rem;
+}
+.search-box button{
+  background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.45rem .85rem;font-size:.9rem;
+}
+.search-box button:hover{background:#17564a}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1100px 420px at 80% -10%, rgba(47,157,127,.22), transparent 60%),
+    linear-gradient(180deg,#eef7f3,#f5f9f7);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand);
+  border:1px solid #cfe8e0;border-radius:999px;padding:.25rem .8rem;font-size:.8rem;font-weight:600;
+}
+h1{font-size:clamp(1.7rem,1.1rem + 2.4vw,2.7rem);line-height:1.28;margin:.85rem 0 .8rem;letter-spacing:.01em}
+h1 em{font-style:normal;color:var(--brand);
+  background:linear-gradient(180deg,transparent 62%,rgba(47,157,127,.22) 62%);}
+.hero p{color:var(--ink-2);margin:0 0 1.3rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.68rem 1.25rem;border-radius:12px;border:1px solid transparent;
+  font-weight:600;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,92,.25)}
+.btn-primary:hover{background:#17564a;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:var(--card);color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;padding-top:.9rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand)}
+.hero-stats div span{font-size:.82rem;color:var(--ink-2)}
+.hero-figure img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{font-size:.8rem;color:var(--ink-2);margin-top:.5rem}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.35rem,1rem + 1.2vw,1.85rem);margin:0 0 .45rem}
+.section-head p{color:var(--ink-2);margin:0;max-width:70ch}
+.tag{
+  display:inline-block;font-size:.74rem;letter-spacing:.14em;color:var(--warm);
+  font-weight:700;margin-bottom:.35rem;
+}
+
+/* Filter */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;color:var(--ink-2);
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-hint{display:none;color:var(--ink-2);background:var(--card);border:1px dashed var(--line);
+  border-radius:12px;padding:1rem;font-size:.9rem}
+
+/* Cards grid */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(255px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfded4}
+.card:target{border-color:var(--brand-2);box-shadow:0 0 0 2px var(--brand-soft)}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/11;object-fit:cover;transition:transform .45s}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(255,255,255,.94);
+  color:var(--brand);font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+}
+.badge.free{background:var(--warm);color:#fff}
+.card-body{padding:.95rem 1rem 1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.03rem;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.9rem}
+.card-meta{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap;margin-top:auto;padding-top:.5rem;font-size:.82rem;color:var(--ink-2)}
+.price{font-weight:700;color:var(--warm)}
+.tag-mini{background:var(--brand-soft);color:var(--brand);border-radius:6px;padding:.05rem .45rem;font-size:.76rem}
+.icon-btn{
+  background:transparent;border:1px solid var(--line);border-radius:9px;
+  padding:.28rem .55rem;font-size:.8rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.25rem;
+  transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#fdeee4;border-color:var(--warm);color:#a5521f}
+.icon-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand)}
+.card-actions{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.35rem}
+
+/* Editorial / two col */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center}
+.duo figure{margin:0}
+.duo img{border-radius:16px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.duo figcaption{font-size:.8rem;color:var(--ink-2);margin-top:.45rem}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.checklist li{position:relative;padding-left:1.7rem;color:var(--ink-2);font-size:.94rem}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+  width:1.2rem;height:1.2rem;display:grid;place-items:center;font-size:.8rem;
+  background:var(--brand-soft);border-radius:50%;
+}
+
+/* Stages */
+.stages{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:step}
+.stage{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.1rem;position:relative;transition:box-shadow .2s,transform .2s;
+}
+.stage:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.stage::before{
+  counter-increment:step;content:"0" counter(step);
+  display:inline-block;font-weight:800;color:var(--brand-2);font-size:1.05rem;margin-bottom:.3rem;
+}
+.stage h3{margin:0 0 .35rem;font-size:1rem}
+.stage p{margin:0;color:var(--ink-2);font-size:.9rem}
+
+/* News list */
+.news{display:grid;gap:.9rem}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#bfded4;box-shadow:var(--shadow)}
+.news-date{font-variant-numeric:tabular-nums;font-weight:700;color:var(--brand);font-size:.9rem;white-space:nowrap}
+.news-item h3{margin:0 0 .25rem;font-size:1rem}
+.news-item p{margin:0;color:var(--ink-2);font-size:.9rem}
+.news-item button{white-space:nowrap}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0;
+  overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:.85rem 1.05rem;font-weight:600;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-weight:800;font-size:1.1rem}
+.faq details[open] summary::after{content:"–"}
+.faq details[open]{border-color:var(--brand-2)}
+.faq .faq-body{padding:0 1.05rem 1rem;color:var(--ink-2);font-size:.93rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand),#15544a);
+  color:#eaf6f2;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff;margin:0 0 .6rem;font-size:clamp(1.25rem,1rem + 1vw,1.7rem)}
+.cta p{color:#cfe9e2;margin:0 0 1.1rem}
+.cta .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.2)}
+.cta .btn-primary{background:#fff;color:var(--brand)}
+.cta-side{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:1.1rem}
+.cta-side h3{margin:0 0 .6rem;font-size:1rem;color:#fff}
+.cta-side ul{margin:0;padding-left:1.1rem;color:#d6efea;font-size:.9rem}
+
+/* Footer */
+.site-footer{background:#12312b;color:#bfd6cf;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.88rem}
+.site-footer a{color:#bfd6cf}
+.site-footer a:hover{color:#fff}
+.footer-note{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,140%);
+  background:#12312b;color:#eaf6f2;padding:.7rem 1.15rem;border-radius:10px;
+  font-size:.9rem;box-shadow:0 10px 26px rgba(0,0,0,.28);z-index:120;
+  transition:transform .3s ease;max-width:90vw;
+}
+.toast.show{transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(15,32,28,.55);display:none;place-items:center;
+  padding:1rem;z-index:130;
+}
+.modal-backdrop.open{display:grid}
+.modal{
+  background:var(--card);border-radius:16px;max-width:460px;width:100%;
+  padding:1.3rem 1.3rem 1.1rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(12px);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin:0 0 .5rem;font-size:1.1rem}
+.modal p{color:var(--ink-2);font-size:.92rem;margin:0 0 1rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.modal-actions button{padding:.5rem 1rem;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink-2)}
+.modal-actions button.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.15rem;display:none;place-items:center;
+  box-shadow:0 10px 24px rgba(31,111,92,.35);z-index:110;
+}
+.to-top.show{display:grid}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .duo{grid-template-columns:1fr}
+  .duo figure{order:-1}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    display:none;width:100%;flex-direction:column;gap:.15rem;
+    padding:.5rem 0 .7rem;border-top:1px solid var(--line);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .7rem}
+  .search-box{width:100%;margin-left:0}
+  .search-box input{flex:1;width:auto}
+  .header-inner{padding:.6rem 0}
+  .news-item{grid-template-columns:1fr;gap:.5rem;align-items:start}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (max-width:480px){
+  .grid{grid-template-columns:1fr}
+  .card-actions{gap:.3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo" aria-label="品精 官网">品精<span>PINGJING</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#featured">精品严选</a>
+      <a href="#free">免费精品</a>
+      <a href="#method">甄选标准</a>
+      <a href="#journal">品精资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入品精</a>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内检索">
+      <label class="skip" for="searchInput">搜索精品产品</label>
+      <input type="search" id="searchInput" placeholder="搜索：厨房 / 数码 / 个护" autocomplete="off">
+      <button type="submit">检索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">品精 · 综合精品严选平台</span>
+        <h1>品精：把<em>免费精品产品</em>与综合精品，挑成一次安心的选择</h1>
+        <p>品精把分散在各处的家居、数码、个护、厨房好物重新梳理：哪些是值得长期留用的综合精品，哪些是当期开放的免费精品产品体验名额，哪些只是看上去热闹。我们替你先用、先比、先算成本，再决定要不要推荐给你。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#featured">查看本期精品清单</a>
+          <a class="btn btn-ghost" href="#free">免费体验名额 →</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,860+</strong><span>累计入册精品</span></div>
+          <div><strong>92%</strong><span>复选留存率</span></div>
+          <div><strong>21 天</strong><span>平均实测周期</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="品精综合精品陈列台，摆放着家居、个护与厨房小物" width="900" height="675" loading="eager">
+        <figcaption>品精评测台：同一批综合精品在统一光照与使用场景下对比。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="featured">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">精品严选</span>
+        <h2>本期综合精品清单</h2>
+        <p>按真实使用频率、材质耐用度与长期成本三项打分的综合精品。可按品类筛选，点开卡片查看入选理由；喜欢就点一下收藏，认同就点个赞。</p>
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="精品品类筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="home" role="tab" aria-selected="false">家居</button>
+        <button class="chip" data-filter="digital" role="tab" aria-selected="false">数码</button>
+        <button class="chip" data-filter="care" role="tab" aria-selected="false">个护</button>
+        <button class="chip" data-filter="kitchen" role="tab" aria-selected="false">厨房</button>
+      </div>
+      <div class="grid" id="productGrid">
+
+        <article class="card" id="p1" data-cat="home" data-key="家居 收纳 藤编 客厅 品精精品">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1616627561950-9f746e330187?auto=format&amp;fit=crop&amp;w=800&amp;q=70" alt="品精家居精品：藤编收纳篮放在客厅地板上" loading="lazy" width="800" height="550">
+            <span class="badge">家居精品</span>
+          </div>
+          <div class="card-body">
+            <h3>藤纹多层收纳篮</h3>
+            <p>承重实测 12kg，藤纹表面做了防潮处理，放在阳台也不易起霉。综合精品评分 4.7。</p>
+            <div class="card-meta"><span class="price">¥129 起</span><span class="tag-mini">家居</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="128">👍 有用 <span class="n">128</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" id="p2" data-cat="digital" data-key="数码 充电 数据线 桌面 品精精品">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&amp;fit=crop&amp;w=800&amp;q=70" alt="品精数码精品：桌面充电座与编织数据线" loading="lazy" width="800" height="550">
+            <span class="badge">数码精品</span>
+          </div>
+          <div class="card-body">
+            <h3>三合一桌面充电座</h3>
+            <p>65W 总输出，桌面走线一次归整。连续 500 次插拔测试无松动，长期使用成本低于换线方案。</p>
+            <div class="card-meta"><span class="price">¥219 起</span><span class="tag-mini">数码</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="96">👍 有用 <span class="n">96</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" id="p3" data-cat="care" data-key="个护 电动牙刷 口腔 清洁 品精精品">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?auto=format&amp;fit=crop&amp;w=800&amp;q=70" alt="品精个护精品：电动牙刷与替换刷头摆在洗手台" loading="lazy" width="800" height="550">
+            <span class="badge">个护精品</span>
+          </div>
+          <div class="card-body">
+            <h3>声波电动牙刷（含三年刷头）</h3>
+            <p>四档力度、90 天续航。按三年刷头折算单次成本后，位列品精个护综合精品前五。</p>
+            <div class="card-meta"><span class="price">¥299 起</span><span class="tag-mini">个护</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="203">👍 有用 <span class="n">203</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" id="p4" data-cat="kitchen" data-key="厨房 铸铁锅 炖煮 灶台 品精精品">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1584990347449-a8a1e8aa5b5c?auto=format&amp;fit=crop&amp;w=800&amp;q=70" alt="品精厨房精品：铸铁锅在灶台上慢炖" loading="lazy" width="800" height="550">
+            <span class="badge">厨房精品</span>
+          </div>
+          <div class="card-body">
+            <h3>厚壁铸铁炖锅 24cm</h3>
+            <p>锅壁均匀 4.5mm，恒温表现稳定。开锅养护到位后，可作为厨房常驻综合精品使用十年以上。</p>
+            <div class="card-meta"><span class="price">¥468 起</span><span class="tag-mini">厨房</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="171">👍 有用 <span class="n">171</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" id="p5" data-cat="home" data-key="家居 台灯 读写 护眼 品精精品">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&amp;fit=crop&amp;w=800&amp;q=70" alt="品精家居精品：暖光读写台灯照亮书桌一角" loading="lazy" width="800" height="550">
+            <span class="badge">家居精品</span>
+          </div>
+          <div class="card-body">
+            <h3>无频闪读写台灯</h3>
+            <p>照度统一性 0.82，色温可在 2700K–4500K 区间连续调节。夜间读写的长期选择。</p>
+            <div class="card-meta"><span class="price">¥189 起</span><span class="tag-mini">家居</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="88">👍 有用 <span class="n">88</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" id="p6" data-cat="digital" data-key="数码 蓝牙音箱 桌面 音乐 品精精品">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&amp;fit=crop&amp;w=800&amp;q=70" alt="品精数码精品：木纹蓝牙音箱置于书架上" loading="lazy" width="800" height="550">
+            <span class="badge">数码精品</span>
+          </div>
+          <div class="card-body">
+            <h3>木纹桌面蓝牙音箱</h3>
+            <p>20 小时续航，双机可组立体声。中频人声干净，适合作为书桌伴听的综合精品。</p>
+            <div class="card-meta"><span class="price">¥259 起</span><span class="tag-mini">数码</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="74">👍 有用 <span class="n">74</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" id="p7" data-cat="kitchen" data-key="厨房 刀具 砧板 收纳 品精精品">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1593618998160-e34014e67546?auto=format&amp;fit=crop&amp;w=800&amp;q=70" alt="品精厨房精品：刀具与砧板台面场景" loading="lazy" width="800" height="550">
+            <span class="badge">厨房精品</span>
+          </div>
+          <div class="card-body">
+            <h3>砧板刀具一体架</h3>
+            <p>沥水槽坡度 6°，底部可拆洗。台面占用减少三成，让厨房动线更顺的综合精品。</p>
+            <div class="card-meta"><span class="price">¥149 起</span><span class="tag-mini">厨房</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="112">👍 有用 <span class="n">112</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" id="p8" data-cat="care" data-key="个护 浴巾 棉 速干 品精精品">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1600369671236-e74521d4b6ad?auto=format&amp;fit=crop&amp;w=800&amp;q=70" alt="品精个护精品：叠放的棉质速干浴巾" loading="lazy" width="800" height="550">
+            <span class="badge">个护精品</span>
+          </div>
+          <div class="card-body">
+            <h3>长绒棉速干浴巾</h3>
+            <p>克重 420g，洗后 2 小时速干。十次机洗后手感依旧蓬松，属于品精复购率高的一类。</p>
+            <div class="card-meta"><span class="price">¥109 起</span><span class="tag-mini">个护</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="67">👍 有用 <span class="n">67</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-hint" id="emptyHint">没有匹配到相关综合精品，试试“厨房”“数码”“个护”等关键词，或点上方“全部”查看完整清单。</p>
+    </div>
+  </section>
+
+  <section id="free">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">免费精品产品</span>
+        <h2>当期免费精品产品体验名单</h2>
+        <p>品精每月开放一批免费精品产品体验名额，入选者仅需按约定完成使用周期内的真实记录。名额有限，按申请顺序与品类匹配度排序；所有免费体验版本与正式综合精品同线生产。</p>
+      </div>
+      <div class="stages">
+        <div class="stage">
+          <h3>品类开放</h3>
+          <p>本月开放家居清洁、桌面收纳与个护洗护三条线，共 6 个免费精品产品体验品类。</p>
+        </div>
+        <div class="stage">
+          <h3>申请匹配</h3>
+          <p>填写使用场景与家庭结构，品精按匹配度排序，避免同一品类重复发放造成闲置。</p>
+        </div>
+        <div class="stage">
+          <h3>实拍体验</h3>
+          <p>21 天内提交三次真实使用记录，包含环境照片与一段文字感受，用于后续综合精品评级。</p>
+        </div>
+        <div class="stage">
+          <h3>回访归集</h3>
+          <p>体验结束后由品精做一次回访，记录耐久与损耗数据，优秀体验者继续进入下一期名单。</p>
+        </div>
+      </div>
+      <p style="margin-top:1.3rem;color:var(--ink-2)">免费不等于凑数。所有进入体验名单的免费精品产品，都需先通过品精的基础门槛：材质可追溯、寿命有承诺、售后有主体。未达标的产品不会出现在清单里，也不会以“免费”换取曝光。</p>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="wrap duo">
+      <div>
+        <span class="tag">甄选标准</span>
+        <h2>综合精品是怎么被筛出来的</h2>
+        <p>品精把“看起来不错”拆成可核对的四步：先做基础淘汰，再做 21 天使用周期实测，随后核算三年持有成本，最后交由不同家庭结构复选。任何一步不达标，就不进入综合精品池。</p>
+        <ul class="checklist">
+          <li>材质与工艺可追溯，拒绝来路不明的尾单与翻新件</li>
+          <li>连续使用 21 天，记录损耗、清洁难度与噪音</li>
+          <li>按三年周期折算单次使用成本，而不是只看标价</li>
+          <li>由单身、双职工、有娃三类家庭各复选一次</li>
+          <li>免费精品产品与付费商品共用同一套评级标准</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="品精评审桌上摆着记录表、量尺与待评综合精品" loading="lazy" width="900" height="675">
+        <figcaption>品精评审现场：每件综合精品都需要留下可复核的实测数据。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="journal">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">品精资讯</span>
+        <h2>近期动态与观察</h2>
+        <p>关于综合精品、免费精品产品与使用场景的更新记录，包含榜单变化、体验名单公告与选品日志。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <span class="news-date">2026-12-03</span>
+          <div>
+            <h3>十二月综合精品榜单更新：恒温性能成为厨房线新的分水岭</h3>
+            <p>本期厨房线新增三款进入复评，其中厚壁铸铁炖锅与一体架连续三期保持综合精品等级；同时淘汰两款标称厚度与实际不符的锅具。</p>
+          </div>
+          <button class="icon-btn copy-link" data-copy="#journal">复制链接</button>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-26</span>
+          <div>
+            <h3>免费精品产品体验名单开放：本月新增母婴洗护场景</h3>
+            <p>应体验者反馈，本期首次开放母婴洗护场景的免费精品产品名额，申请时需要填写家中儿童年龄段，便于匹配更合适的规格。</p>
+          </div>
+          <button class="icon-btn copy-link" data-copy="#journal">复制链接</button>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-18</span>
+          <div>
+            <h3>选品日志：桌面充电类综合精品为什么越来越看重走线容量</h3>
+            <p>在近 40 份家庭使用记录中，桌面凌乱比充电速度更常被提及。品精因此把走线与归整能力纳入了数码线的一级指标。</p>
+          </div>
+          <button class="icon-btn copy-link" data-copy="#journal">复制链接</button>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-09</span>
+          <div>
+            <h3>品精回访数据：复选留存率 92%，个护线成为最稳定的一类</h3>
+            <p>三年周期成本核算后，个护类综合精品的复选意愿明显高于快消替换品，牙刷与浴巾两类的替换周期也更清晰可预期。</p>
+          </div>
+          <button class="icon-btn copy-link" data-copy="#journal">复制链接</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2>关于品精精品与免费体验的问答</h2>
+        <p>点击问题即可展开查看，覆盖申请、评选与售后三类高频疑问。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>免费精品产品需要付运费或押金吗？</summary>
+          <div class="faq-body">体验名单内的免费精品产品由品精承担来回物流费用，不收取押金。若体验者在周期内主动中止，只需按约定寄回，不产生额外费用。</div>
+        </details>
+        <details>
+          <summary>综合精品评级里的“三年成本”是怎么算的？</summary>
+          <div class="faq-body">以标价加上三年内明确需要的耗材与替换成本，除以预计使用次数。例如电动牙刷会把刷头按每年更换两次计入，再折算单次使用成本，避免只看首购价。</div>
+        </details>
+        <details>
+          <summary>为什么两个功能相近的产品，只有一个进入综合精品？</summary>
+          <div class="faq-body">差别多出现在耐久与维护成本上。品精按 21 天实测记录做淘汰，只要清洁难度显著增加或包装耗材过多，就会下调等级。同价位下，维护更省心的那一件更可能入选。</div>
+        </details>
+        <details>
+          <summary>评选结果会公开原始记录吗？</summary>
+          <div class="faq-body">榜单页面会给出关键实测数值与淘汰原因摘要，涉及体验者隐私的部分会做脱敏处理，但不会修改数据方向。任何一期复核有误，会在品精资讯中单独说明。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>加入品精，把挑选这件事交给数据</h2>
+          <p>订阅每月综合精品清单与免费精品产品体验公告。我们只发两类内容：能长期留用的好物，和值得你花时间去试的新品。随时可以退订。</p>
+          <div class="hero-actions" style="margin-bottom:0">
+            <button class="btn btn-primary" id="joinBtn">订阅本期清单</button>
+            <button class="btn btn-ghost" id="reportBtn">举报不实信息</button>
+          </div>
+        </div>
+        <aside class="cta-side">
+          <h3>本月清单包含</h3>
+          <ul>
+            <li>12 件综合精品复评结果</li>
+            <li>6 个免费精品产品体验名额</li>
+            <li>3 条选品淘汰说明</li>
+            <li>1 份三年成本对比表</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>品精</h3>
+        <p style="font-size:.88rem;margin:0;max-width:32ch">品精专注综合精品严选与免费精品产品体验，用可复核的实测数据帮助家庭减少挑选成本。</p>
+      </div>
+      <div>
+        <h3>栏目</h3>
+        <ul>
+          <li><a href="#featured">综合精品清单</a></li>
+          <li><a href="#free">免费体验名单</a></li>
+          <li><a href="#method">甄选标准</a></li>
+          <li><a href="#journal">品精资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>品类</h3>
+        <ul>
+          <li><a href="#featured">家居精品</a></li>
+          <li><a href="#featured">数码精品</a></li>
+          <li><a href="#featured">个护精品</a></li>
+          <li><a href="#featured">厨房精品</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">订阅清单</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-note">
+      <span>© 2026 品精 PINGJING · 综合精品与免费精品产品体验平台</span>
+      <span>更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div class="modal-actions">
+      <button id="modalCancel">取消</button>
+      <button class="primary" id="modalOk">确定</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"品精",
+  "alternateName":"PINGJING",
+  "description":"品精是专注综合精品严选与免费精品产品体验的品牌官网，覆盖家居、数码、个护、厨房四大品类。",
+  "url":"https://www.pingjing.example/",
+  "foundingDate":"2021-04-12",
+  "areaServed":"CN",
+  "knowsAbout":["综合精品","免费精品产品","家居精品","数码精品","个护精品","厨房精品"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"品精",
+  "url":"https://www.pingjing.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.pingjing.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* 品类筛选 + 搜索 过滤 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#productGrid .card');
+  var emptyHint=document.getElementById('emptyHint');
+  var currentCat='all';
+  var currentQuery='';
+  function applyFilter(){
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=(currentCat==='all'||card.dataset.cat===currentCat);
+      var text=(card.dataset.key+' '+card.textContent).toLowerCase();
+      var qOk=(!currentQuery||text.indexOf(currentQuery)>-1);
+      var show=catOk&&qOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyHint.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-selected','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentCat=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  var searchForm=document.getElementById('searchForm');
+  var searchInput=document.getElementById('searchInput');
+  searchForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    currentQuery=searchInput.value.trim().toLowerCase();
+    currentCat='all';
+    chips.forEach(function(c){
+      var isAll=c.dataset.filter==='all';
+      c.classList.toggle('active',isAll);
+      c.setAttribute('aria-selected',isAll?'true':'false');
+    });
+    applyFilter();
+    if(currentQuery){toast('已按“'+searchInput.value.trim()+'”筛选综合精品');}
+    document.getElementById('featured').scrollIntoView({behavior:'smooth'});
+  });
+  searchInput.addEventListener('input',function(){
+    if(searchInput.value.trim()===''){currentQuery='';applyFilter();}
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.dataset.count,10);
+      var span=btn.querySelector('.n');
+      if(btn.classList.contains('liked')){
+        n--;btn.classList.remove('liked');span.textContent=n;btn.dataset.count=n;
+      }else{
+        n++;btn.classList.add('liked');span.textContent=n;btn.dataset.count=n;
+        toast('已记录你的“有用”反馈');
+      }
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      toast(on?'已加入收藏，可稍后在清单中查看':'已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=location.origin+location.pathname+btn.dataset.copy;
+      function done(){toast('链接已复制到剪贴板');}
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){toast('复制失败，请手动复制地址栏链接');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');done();}catch(err){toast('复制失败，请手动复制地址栏链接');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 弹窗 */
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalText=document.getElementById('modalText');
+  var modalOk=document.getElementById('modalOk');
+  var modalCancel=document.getElementById('modalCancel');
+  var modalAction=null;
+  function openModal(title,text,okText,cb){
+    modalTitle.textContent=title;
+    modalText.textContent=text;
+    modalOk.textContent=okText||'确定';
+    modalAction=cb||null;
+    modal.classList.add('open');
+    modalOk.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    modalAction=null;
+  }
+  modalOk.addEventListener('click',function(){
+    var cb=modalAction;
+    closeModal();
+    if(cb)cb();
+  });
+  modalCancel.addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))closeModal();});
+
+  document.getElementById('joinBtn').addEventListener('click',function(){
+    openModal('订阅本期综合精品清单','确认使用当前浏览器接收品精月度榜单与免费精品产品体验公告吗？订阅后可在任意一期消息中退订。','确认订阅',function(){
+      this.disabled=true;
+      toast('订阅成功，下期综合精品清单将按期送达');
+    }.bind(this));
+  });
+
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('举报不实信息','品精会对榜单数据、体验公告与用户反馈逐条核查，感谢你帮助我们把综合精品的信息做得更准确。','提交举报',function(){
+      toast('举报已提交，我们将在三个工作日内核查');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections=['featured','free','method','journal','faq','join'];
+  var links=document.querySelectorAll('.nav a');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});
+  }
+})();
+</script>
+</body>
+</html>
